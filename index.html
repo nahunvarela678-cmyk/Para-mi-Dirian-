@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buenas Noches, Dirian♡</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #0b0c10, #1f2833, #0b0c10);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 550px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.2rem;
+            color: #c5a880;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(197, 168, 128, 0.3);
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #8892b0;
+            margin-bottom: 25px;
+        }
+
+        .message {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #e6f1ff;
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #c5a880;
+            font-weight: 600;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #c5a880, #a38153);
+            color: #0b0c10;
+            border: none;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(197, 168, 128, 0.4);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(197, 168, 128, 0.6);
+        }
+
+        .hidden-message {
+            display: none;
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.1rem;
+            color: #e6f1ff;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Estrellas decorativas de fondo */
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.5;
+            animation: twinkle 2s infinite ease-in-out;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Estrellas generadas en fondo -->
+    <div class="star" style="width: 2px; height: 2px; top: 10%; left: 15%;"></div>
+    <div class="star" style="width: 3px; height: 3px; top: 25%; left: 80%; animation-delay: 1s;"></div>
+    <div class="star" style="width: 2px; height: 2px; top: 70%; left: 10%; animation-delay: 0.5s;"></div>
+    <div class="star" style="width: 3px; height: 3px; top: 85%; left: 75%; animation-delay: 1.5s;"></div>
+
+    <div class="container">
+        <h1>Buenas Noches, Dirian♡</h1>
+        <p class="subtitle">Un detalle antes de dormir</p>
+        
+        <div class="message">
+            <p>Antes de que termine el día, quería dejarte este pequeño espacio para recordarte lo especial que eres. No hay un solo momento en el que no me parezca increíble lo <span class="highlight">hermosa</span> que eres, pero si hay algo que realmente me atrapa, son <span class="highlight">tus ojos</span>... tienen una forma única de brillar que me encanta por completo.</p>
+            <br>
+            <p>Quiero que sepas algo con total claridad: <span class="highlight">te quiero</span>, me me fascinas en todos los sentidos y no busco algo pasajero. <span class="highlight">Quiero todo contigo</span>, construir momentos reales, compartir días buenos y apoyarte en cada paso.</p>
+        </div>
+
+        <button class="btn" onclick="mostrarDetalle()">Toca aquí ✨</button>
+
+        <div id="extra" class="hidden-message">
+            <p>Que descanses profundamente y que tengas la noche más tranquila. Mañana será un gran día. 🌙✨</p>
+        </div>
+    </div>
+
+    <script>
+        function mostrarDetalle() {
+            const extra = document.getElementById('extra');
+            extra.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
